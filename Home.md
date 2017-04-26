@@ -11,11 +11,11 @@ Danach kann man die Board Konfiguration unter **Werkzeuge > Board > Boardmanager
 
 ## Arduino Bootloader installieren
 
-Der nächste Schritt besteht darin, den Arduino Bootloader auf den Prozessor zu flashen. Dadurch besteht dann die Möglichkeit Programme direkt aus der Arduino IDE über einen USB-seriell Wandler zu laden. Dazu muss aber zunächst der Bootloader geflashed werden. Der Bootloader wird am Ende des Flash Bereich des Prozessors geladen und der Prozessor so programmiert, das dieser Flash Bereich geschützt wird, und nach einem Neustart immer zuerst ausgeführt wird. Der Bootloader selbst machts nichts anderes, als auf Befehle der seriellen Schnittstelle zu lauschen, um ein neues Progrmm zu laden. Oder  das zuletzt geladene Programm im Flash Speicher zu starten.
+Der nächste Schritt besteht darin, den Arduino Bootloader auf den Prozessor zu flashen. Dadurch besteht dann die Möglichkeit Programme direkt aus der Arduino IDE über einen USB-seriell Wandler zu laden. Dazu muss aber zunächst der Bootloader geflashed werden. Der Bootloader wird am Ende des Flash Bereich des Prozessors geladen und der Prozessor so programmiert, das dieser Flash Bereich geschützt wird, und nach einem Neustart immer zuerst ausgeführt wird. Der Bootloader selbst macht nichts anderes, als auf Befehle der seriellen Schnittstelle zu lauschen, um ein neues Progrmm zu laden. Oder  das zuletzt geladene Programm im Flash Speicher zu starten.
 
 Für das einmalige Flashen des Bootloaders wird ein ISP Programmer benötigt. Wer keinen ISP Programmer hat, kann auch ein Arduino Board als ISP Programmer benutzen. Siehe https://www.arduino.cc/en/Tutorial/ArduinoISP
 
-### ISP Porgrammer
+### ISP Programmer
 Der ISP Flasher sollte von der Arduino IDE unterstützt werden. Die Liste der unterstützten ISP Programmer findet man unter **Werkzeuge > Programmer**. Falls der vorhanden Programmer nicht dabei ist, siehe nächsten Abschnitt.
 Die Schritte im einzelnen:
 * ISP Programmer mit dem 10poligen (ST6) bzw. 6poligen (ST5) ISP Steckverbinder auf dem c'T-Bot Mainboard verbinden
