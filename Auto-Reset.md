@@ -3,13 +3,14 @@ Um den c't-Bot vollständig unter der Arduino IDE verwenden zu können, ist eine
 ## Adapter c't-Bot -> FTDI-Kabel
 
 Falls man einen USB-seriell Adapter der pinkompatibel zu einem FTDI-Kabel verwendet, ist folgender Adapter 6-polige Stiftleiste (FTDI-Kabel) auf 8-polige Buchsenleiste (J4 vom c't-Bot) notwendig.
+``
 1. GND (schwarz) -- Pin 8 J4
 2. CTS (braun)   -- n.c
 3. VCC (rot)     -- n.c.
 4. TXD (orange)  -- Pin 2 J4
 5. RXD (gelb)    -- Pin 3 J4
 6. RTS (grün)    -- Pin 5 J4
-
+``
 
 ## Auto-Reset Modifikation
 
