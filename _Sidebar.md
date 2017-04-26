@@ -1,5 +1,5 @@
 ## Einführung
-* Installation
+* [Installation](Installation)
 ## Modifikationen
 * Auto Reset
 ## Beispiele
