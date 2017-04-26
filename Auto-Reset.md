@@ -14,4 +14,4 @@ Falls man einen USB-seriell Adapter der pinkompatibel zu einem FTDI-Kabel verwen
 
 ## Auto-Reset Modifikation
 
-Die Auto-Reset Modifikation wirdeinfach von Pin5 (RTS) am Steckbverbinder J4 zum Pin 10 am Prozessor.
+Für die Auto-Reset Modifikation wird einfach ein 100nF Kondensator zwischen Pin5 (RTS) am Steckbverbinder J4 und Pin 10 (Reset) am Prozessor gelötet.
