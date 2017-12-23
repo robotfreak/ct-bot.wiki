@@ -18,6 +18,8 @@ Neben den Original Elektronik Teilen des c't-Bots wird für die 3D-geruckte Vari
 * 2x Wheels (3D gedruckt)
 * optional 1x FrontPanel-Sharp (für 2x Sharp GP2D12 Infrarot Distanzsensoren)
 * optional 1x FrontPanel-Ultrasonic (für 1x Ultraschall Sensor HC-SR04 + I2C Backpack und 2x Sharp GP2D12 Infrarot Distanzsensoren)
+* optional 1x Arm (3D gedruckt) 
+* optional 1x MG90 Micro Servo für Arm
 * 8x M2,5 Einpressmuttern von [eBay](http://www.ebay.de/itm/Einpressmutter-M2-5-Messing-30-Stuck-jetzt-noch-preiswerter-/272291749641?roken=cUgayN) oder Blechschrauben mit 2,9mm Durchmesser verwenden
 * 2x O-Ringe Aussen-Durchmesser, 55mm Innen-Durchmesser 45mm, 5mm Schnurstärkevon [eBay](http://www.ebay.de/itm/O-Ring-43-55-mm-x-Schnurstarke-5-mm-NBR-70-Dichtring-0Ring-Nullring-/152189531172?roken=cUgayN )
 * 1x Stützrad Pololu Ball Caster 3/8" von [Watterott](http://www.watterott.com/de/Pololu-Ball-Caster-with-3/8-Metal-Ball)
