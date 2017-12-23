@@ -18,3 +18,4 @@ Neben den Original Elektronik Teilen des c't-Bots wird für die 3D-geruckte Vari
 * 8x M2,5 Einpressmuttern von [eBay](http://www.ebay.de/itm/Einpressmutter-M2-5-Messing-30-Stuck-jetzt-noch-preiswerter-/272291749641?roken=cUgayN)
 * 2x O-Ringe Aussen-Durchmesser, 55mm Innen-Durchmesser 45mm, 5mm Schnurstärkevon [eBay](http://www.ebay.de/itm/O-Ring-43-55-mm-x-Schnurstarke-5-mm-NBR-70-Dichtring-0Ring-Nullring-/152189531172?roken=cUgayN )
 * 1x Stützrad Pololu Ball Caster 3/8" von [Watterott](http://www.watterott.com/de/Pololu-Ball-Caster-with-3/8-Metal-Ball)
+* Optional 1x Ultraschall Sensor mit I2C Anschluss von [Aliexpress](https://de.aliexpress.com/item/PIXHAWK-PIX-APM-Flight-Controller-UltrasonicPosition-Module-Digital-I2C-Module/32812060782.html)
