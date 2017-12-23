@@ -1,10 +1,13 @@
-Die Chassis Teile des ct-Bots können auf einem 3D-Drucker gedruckt werden. 
+Die Chassis Teile des ct-Bots können auch auf einem 3D-Drucker gedruckt werden. 
 
-Benötigt werden nur die Dateien aus dem [CAD/STL](https://github.com/robotfreak/ct-bot/tree/master/CAD/STL) Ordner. Die [3D Design Files](https://github.com/robotfreak/ct-bot/tree/master/CAD/Sketchup) wurden mit Sketchup erzeugt.
+Benötigt werden dazu nur die Dateien aus dem [CAD/STL](https://github.com/robotfreak/ct-bot/tree/master/CAD/STL) Ordner. Die [3D Design Files](https://github.com/robotfreak/ct-bot/tree/master/CAD/Sketchup) wurden mit Sketchup erzeugt.
 
 ![ctbot-3D](https://github.com/robotfreak/ct-bot/blob/master/wiki/images/ctbot-3D.jpg)
 
-Gedruckt werden die Teile mindestens mit 0,2mm Auflösung, 30% Infill (Räder mit 100%).
+Gedruckt werden die Teile:
+* PLA oder ABS
+* Auflösung 0,2mm oder besser, 
+* 30% Infill (Räder mit 100% Infill).
 
 ### Teileliste
 
